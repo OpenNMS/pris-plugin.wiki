@@ -24,7 +24,7 @@ Worksheet name: `myRouter`
 
 :information_source: Reminder: `${OPENNMS_HOME}` is in RHEL/CentOS `/opt/opennms` and in Debian/Ubuntu `/usr/share/opennms`. We use `/opt/opennms` here in this example.
 
-*** Step 1: Download and install the [pris-plugin](https://github.com/OpenNMS/pris-plugin/releases) in OpenNMS ***
+**Step 1:** Download and install the [pris-plugin](https://github.com/OpenNMS/pris-plugin/releases) in OpenNMS
 
 ```
 cd /opt/opennms
@@ -42,7 +42,7 @@ Password:
 opennms-plugins-pris-xls                    | 1.0.0            | x        | Started     | openmms-plugins-pris-features    | OpenNMS :: Plugins :: Pris :: XLS
 ```
 
-***Step 2: Create a configuration file per requisition (worksheet) ***
+**Step 2:** Create a configuration file per requisition (worksheet)
 
 File: /opt/opennms/etc/org.opennms.plugins.feature.pris-myServer.cfg
 
@@ -64,7 +64,7 @@ mapper = echo
 
 As soon as you create the configuration files, they will be loaded automatically.
 
-*** Step 3: Import the requisitions via the Karaf Shell ***
+**Step 3:** Import the requisitions via the Karaf Shell ***
 
 ```plain
 ssh admin@localhost -p 8101
