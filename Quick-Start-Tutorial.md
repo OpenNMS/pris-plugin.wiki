@@ -44,7 +44,7 @@ opennms-plugins-pris-xls                    | 1.0.0            | x        | Star
 
 **Step 2:** Create a configuration file per requisition (worksheet)
 
-File: /opt/opennms/etc/org.opennms.plugins.feature.pris-myServer.cfg
+File: `/opt/opennms/etc/org.opennms.plugins.feature.pris-myServer.cfg`
 
 ```plain
 name = myServer
@@ -53,7 +53,7 @@ source.file = /opt/opennms/etc/inventory/inventory.xls
 mapper = echo
 ```
 
-File: /opt/opennms/etc/org.opennms.plugins.feature.pris-myRouter.cfg
+File: `/opt/opennms/etc/org.opennms.plugins.feature.pris-myRouter.cfg`
 
 ```plain
 name = myRouter
@@ -64,7 +64,7 @@ mapper = echo
 
 As soon as you create the configuration files, they will be loaded automatically.
 
-**Step 3:** Import the requisitions via the Karaf Shell ***
+**Step 3:** Import the requisitions via the Karaf Shell
 
 ```plain
 ssh admin@localhost -p 8101
