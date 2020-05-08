@@ -33,8 +33,3 @@ The order in which the columns are arranged is irrelevant. Also additional colum
 
 CAUTION: Check the format of cells to avoid problems with data like IP address.
 
-.Example configuration for the requisition myRouter from an XLS spreadsheet
-[source,bash]
-----
-include::static/configs/examples/xlsExample/requisitions/myRouter/requisition.properties[]
-----
