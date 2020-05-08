@@ -24,6 +24,8 @@ Worksheet name: `myRouter`
 
 :information_source: Reminder: `${OPENNMS_HOME}` is in RHEL/CentOS `/opt/opennms` and in Debian/Ubuntu `/usr/share/opennms`. We use `/opt/opennms` here in this example.
 
+⚠️ Please use only Excel files compatible with Excel 1997-2004 format, the library we use cannot handle `xlsx` files.
+
 **Step 1:** Download and install the [pris-plugin](https://github.com/OpenNMS/pris-plugin/releases) in OpenNMS
 
 ```
