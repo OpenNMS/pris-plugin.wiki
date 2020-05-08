@@ -1,0 +1,7 @@
+[options="header",cols="1,^1,10"]
+|========================
+| Parameter         | Required | Description
+| `source`          | *        | set `xls` to use the XLS source for this requisition
+| `source.file`     | *        | path of the XLS file to read relative to the `requisition.properties`
+| `source.encoding` |          | encoding of the xls file. Default is ISO-8859-1
+|========================
