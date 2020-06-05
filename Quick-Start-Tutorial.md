@@ -29,8 +29,7 @@ Worksheet name: `myRouter`
 **Step 1:** Download and install the [pris-plugin](https://github.com/OpenNMS/pris-plugin/releases) in OpenNMS
 
 ```
-cd /opt/opennms
-mkdir deploy
+cd /opt/opennms/deploy
 wget https://github.com/OpenNMS/pris-plugin/releases/download/v1.0.0/opennms-pris-plugin-1.0.0.kar
 ```
 
